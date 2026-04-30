@@ -1,0 +1,254 @@
+.container {
+  margin-top: 15px;
+  max-width: 100%;
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.tab-group,
+.tab-group-vertical {
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.tab-group>li,
+.tab-group-vertical>li {
+  border: 1px solid #428bca;
+  border-radius: 0px;
+  position: relative;
+  float: left;
+  padding: 10px 10px;
+  width: 150px;
+  text-align: center;
+}
+
+.tab-group>li:hover {
+  cursor: pointer;
+}
+
+.tab-group>li {
+  color: #2A2D8E;
+}
+
+.tab-group>li.active {
+  background-color: #428bca;
+}
+
+.tab-group>li.active,
+.tab-group-vertical>li.active {
+  color: #fff;
+}
+
+.tab-group>li>a,
+.tab-group-vertical>li {
+  border-radius: 0;
+}
+
+.tab-group>li>a:hover,
+.tab-group-vertical>li {
+  border-radius: 4px;
+}
+
+.tab-group li+li {
+  margin-left: -1px;
+}
+
+.tab-group>li:not(:first-child):not(:last-child),
+.tab-group>li:not(:first-child):not(:last-child)>a:hover {
+  border-radius: 0;
+}
+
+.tab-group>li:first-child {
+  margin-left: 0;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+.tab-group>li:first-child:not(:last-child),
+.tab-group>li:first-child:not(:last-child)>a:hover {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.tab-group>li:last-child:not(:first-child),
+.tab-group>li:last-child:not(:first-child)>a:hover {
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+.tab-group-vertical>li {
+  display: block;
+  float: none;
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+}
+
+.tab-group-vertical>li+li {
+  margin-top: -1px;
+  margin-left: 0px;
+}
+
+.tab-group-vertical>li:not(:first-child):not(:last-child),
+.tab-group-vertical>li:not(:first-child):not(:last-child)>a:hover {
+  border-radius: 0;
+}
+
+.tab-group-vertical>li:first-child:not(:last-child),
+.tab-group-vertical>li:first-child:not(:last-child)>a:hover {
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.tab-group-vertical>li:last-child:not(:first-child),
+.tab-group-vertical>li:last-child:not(:first-child)>a:hover {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.tab-pane>p {
+  margin-top: 30px;
+}
+
+.toggle-button-004 {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 80px;
+  height: 40px;
+  border-radius: 40px;
+  box-sizing: content-box;
+  background-color: #f5f5f5;
+  cursor: pointer;
+  transition: background-color .4s;
+}
+
+.toggle-button-004:has(:checked) {
+  background-color: #4be28033;
+}
+
+.toggle-button-004::before {
+  position: absolute;
+  left: 2px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #a9a9a9;
+  content: '';
+  transition: left .4s;
+}
+
+.toggle-button-004:has(:checked)::before {
+  left: 45px;
+  background-color: #4be280;
+}
+
+.toggle-button-004::after {
+  position: absolute;
+  left: 16px;
+  transform: translateX(-50%);
+  color: #fff;
+  font-weight: 600;
+  font-size: .9em;
+  content: 'Off';
+  transition: left .4s;
+}
+
+.toggle-button-004:has(:checked)::after {
+  left: 60px;
+  content: 'On';
+}
+
+.toggle-button-004 input {
+  display: none;
+}
+
+ul.nav .tab-group {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.input_category_title {
+  background-color: #428bca;
+  height: 40px;
+  padding: 5px 10px;
+  color: #fff;
+  font-size: 18px;
+  width: 100%;
+}
+div.network{
+  background-color: #fff;
+  color:#212529;
+  border-style:solid;
+  border-width: 1px 5px;
+  border-color: #428bca;
+}
+
+div.tnl_item {
+  width: 220px;
+  min-width: 220px;
+}
+
+.tab-content div.sts_parent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 70px;
+  height: 40px;
+  width: 80px;
+  border: 0px;
+  border-radius: 20px;
+}
+
+.tab-content div.sts_child {
+  text-align: center;
+  margin: 0 auto;
+}
+
+.tab-content div.sts1 {
+  background: #42ca4d;
+  color: #fff;
+}
+
+.tab-content div.sts0 {
+  background: #a9a9a9;
+  color: #fff;
+}
+
+div.toggle_button {
+  text-align: center !important;
+  width: 80px !important;
+  margin-right: 70px !important;
+}
+
+div.tabbable div.tab-content {
+  min-width: 900px;
+  margin-bottom: 50px;
+}
+
+ul.nav {
+  min-width: 900px;
+}
+
+hr.ope {
+  margin-inline-start: inherit;
+  width: 95%;
+  max-width: 1000px;
+}
+
+i.fa-rotate {
+  cursor: pointer;
+}
+
+div.tnl_item_top {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+div.tnl_logarea {
+  max-width: 1000px;
+  margin-top: 20px;
+}
